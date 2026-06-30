@@ -1,0 +1,13 @@
+{
+  "name": "e2e-testes-biblioteca",
+  "version": "1.0.0",
+  "description": "Testes E2E com Playwright para o sistema de biblioteca",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
